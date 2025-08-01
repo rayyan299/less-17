@@ -1,0 +1,4 @@
+Hello!
+This is a sample file.
+We are learning file handling in Python.
+Let's add one more line at the end.
